@@ -1,0 +1,108 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aliceblue;
+}
+
+table, tr, td, th {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 5px 10px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 5px gray;
+    width: 800px;
+}
+
+.table-box {
+    width: 100%;
+}
+
+.table-head th {
+    padding: 3px;
+}
+
+.main-box a {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    background-color: skyblue;
+    display: inline-block;
+    margin: 5px;
+    border-radius: 4px;
+    box-shadow: 1px 1px 3px gray;
+    font-weight: bold;
+}
+
+.action-btn {
+    text-align: center;
+}
+
+#blue {
+    background-color: blue;
+}
+
+#red {
+    background-color: red;
+}
+
+#green {
+    background-color: green;
+}
+
+.form-box {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 1px 1px 5px gray;
+    padding: 10px;
+    width: 400px;
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-box div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-box input {
+    padding: 5px;
+}
+
+.form-box button {
+    padding: 10px;
+    border: none;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    box-shadow: 1px 1px 3px gray;
+    cursor: pointer;
+    font-size: large;
+}

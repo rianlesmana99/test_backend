@@ -1,0 +1,35 @@
+services:
+  mysql_db:
+    image: mysql:latest
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: 1234567890
+      MYSQL_DATABASE: my_database
+    ports:
+      - "3306:3306"
+
+  php_admin:
+    image: phpmyadmin:latest
+    restart: unless-stopped
+    environment:
+      PMA_HOST: mysql_db
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: 1234567890
+    ports:
+      - "8081:80"
+    depends_on:
+      - mysql_db
+  app:
+    build: ./
+    image: app
+    restart: unless-stopped
+    develop:
+      watch:
+        - path: ./
+          action: sync
+          target: /var/www/html/
+    ports:
+      - "80:80"
+    depends_on:
+    - mysql_db
